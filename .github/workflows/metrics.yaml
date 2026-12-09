@@ -12,7 +12,7 @@ jobs:
       contents: write
     steps:
       - name: left profile 
-        uses: lowlighter/metrics@latest # gh-metrics/metrics@master, stalomeow/metrics@projects-v2
+        uses: gh-metrics/metrics@master # lowlighter/metrics@latest, stalomeow/metrics@projects-v2
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           filename: metrics/metrics.left.svg
