@@ -1297,17 +1297,17 @@
             </section>
             <section class="column">
                 <h3 class="field">Recently used languages</h3>
-                <small>estimation from 1.01mb of code in 534 edited files across 444 commits over last 30 days</small>
+                <small>estimation from 987kb of code in 507 edited files across 431 commits over last 30 days</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="224.8013635941583" height="8" fill="#867db1"/>
-                    <rect mask="url(#languages-bar)" x="224.8013635941583" y="0" width="145.1926673652655" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="369.99403095942375" y="0" width="70.22735412328058" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="440.22138508270433" y="0" width="17.337940548355864" height="8" fill="#1797c0"/>
-                    <rect mask="url(#languages-bar)" x="457.5593256310602" y="0" width="2.440674368939766" height="8" fill="#00e4ff"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="224.15386432271018" height="8" fill="#867db1"/>
+                    <rect mask="url(#languages-bar)" x="224.15386432271018" y="0" width="147.06216995934068" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="371.2160342820509" y="0" width="69.30615963423482" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="440.52219391628563" y="0" width="16.994381927690515" height="8" fill="#1797c0"/>
+                    <rect mask="url(#languages-bar)" x="457.51657584397617" y="0" width="2.483424156023822" height="8" fill="#00e4ff"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
